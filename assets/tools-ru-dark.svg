@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="128" viewBox="0 0 880 128" role="img" aria-labelledby="title description">
+  <title id="title">СТЕК И ИНСТРУМЕНТЫ</title>
+  <desc id="description">Интерфейсы и анимация — TypeScript, React, Vite, архитектура CSS, Three.js, Anime.js, SVG. Сервер и данные — Node.js, Express, SQLite, PostgreSQL, потоковая передача по SSE. ИИ и интерактив — Ollama, OpenRouter, локальные диффузионные модели, Godot / GDScript.</desc>
+  <style>
+    @media (prefers-reduced-motion: reduce) { * { animation: none } }
+  </style>
+  <path d="M0 .5H880" stroke="#2b323c"/>
+  <path d="M0 43.5H880M0 85.5H880" stroke="#21262d"/>
+  <text x="12" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#9fb4cc">Интерфейсы и анимация</text>
+  <text x="256" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c9d1d9">TypeScript, React, Vite, архитектура CSS, Three.js, Anime.js, SVG</text>
+  <text x="12" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#9fb4cc">Сервер и данные</text>
+  <text x="256" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c9d1d9">Node.js, Express, SQLite, PostgreSQL, потоковая передача по SSE</text>
+  <text x="12" y="111" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#9fb4cc">ИИ и интерактив</text>
+  <text x="256" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#c9d1d9">Ollama, OpenRouter, локальные диффузионные модели, Godot / GDScript</text>
+</svg>

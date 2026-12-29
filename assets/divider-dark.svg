@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="18" viewBox="0 0 880 18" role="img" aria-labelledby="title description">
+  <title id="title">◇</title>
+  <desc id="description">◇</desc>
+  <style>
+    @keyframes pulse { 0%, 100% { opacity: .58 } 50% { opacity: 1 } }
+    .pulse { animation: pulse 7s ease-in-out infinite }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none } }
+  </style>
+  <path d="M0 9H419M461 9H880" stroke="#30363d"/>
+  <path d="M419 6V12M461 6V12M432 9 440 1 448 9 440 17Z" fill="none" stroke="#9fb4cc" opacity=".58"/>
+  <path class="pulse" d="M440 4.5 444.5 9 440 13.5 435.5 9Z" fill="#d9465f"/>
+</svg>

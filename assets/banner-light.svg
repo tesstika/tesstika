@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="176" viewBox="0 0 880 176" role="img" aria-labelledby="title description">
+  <title id="title">Testika</title>
+  <desc id="description">Testika · TESSTIKA · CREATIVE WEB &amp; LOCAL AI. Local-first AI studios, interactive 3D web apps, and indie creative tools. TypeScript · React · Three.js · Node/SQLite · Local AI</desc>
+  <style>
+    @keyframes drift { 0%, 100% { transform: translateX(0); opacity: .72 } 50% { transform: translateX(6px); opacity: 1 } }
+    .orbit { animation: drift 7s ease-in-out infinite }
+    @keyframes pulse { 0%, 100% { opacity: .45 } 50% { opacity: 1 } }
+    .pulse { animation: pulse 3s ease-in-out infinite }
+    @media (prefers-reduced-motion: reduce) { .orbit, .pulse { animation: none } }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1">
+      <stop stop-color="#fafbfd"/>
+      <stop offset=".55" stop-color="#f3f5f8"/>
+      <stop offset="1" stop-color="#fbf4f6"/>
+    </linearGradient>
+    <linearGradient id="ridge">
+      <stop stop-color="#4b5c70" stop-opacity=".06"/>
+      <stop offset=".5" stop-color="#4b5c70" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#c2334d" stop-opacity=".45"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="84%" cy="32%" r="36%">
+      <stop stop-color="#c2334d" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#c2334d" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="880" height="176" rx="4"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="880" height="176" fill="url(#sky)"/>
+    <rect width="880" height="176" fill="url(#glow)"/>
+    <path d="M0 44H880M0 132H880" stroke="#4b5c70" stroke-opacity=".06"/>
+    <path d="M620 0V176" stroke="#4b5c70" stroke-opacity=".07"/>
+    <g class="orbit" fill="none">
+      <circle cx="760" cy="56" r="24" stroke="#c2334d" stroke-opacity=".55" stroke-width="1.2"/>
+      <circle cx="760" cy="56" r="38" stroke="#4b5c70" stroke-opacity=".18" stroke-width=".9" stroke-dasharray="3 5"/>
+      <circle class="pulse" cx="760" cy="56" r="3.2" fill="#c2334d"/>
+    </g>
+    <path d="M520 176 618 112 686 142 772 86 880 148V176Z" fill="#e3e9f1" fill-opacity=".72"/>
+    <path d="M520 176 618 112 686 142 772 86 880 148" fill="none" stroke="url(#ridge)" stroke-width="1.3"/>
+  </g>
+  <rect x=".5" y=".5" width="879" height="175" rx="4" fill="none" stroke="#d0d7de"/>
+  <text x="34" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#c2334d" letter-spacing="2.4">TESSTIKA · CREATIVE WEB &amp; LOCAL AI</text>
+  <text x="34" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#141923" font-weight="600" letter-spacing=".5">Testika</text>
+  <text x="34" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#4b5c70">Local-first AI studios, interactive 3D web apps, and indie creative tools.</text>
+  <path d="M34 146H112" stroke="#c2334d" stroke-width="1.5"/>
+  <text x="124" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#57606a">TypeScript · React · Three.js · Node/SQLite · Local AI</text>
+</svg>

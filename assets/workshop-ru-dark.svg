@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="96" viewBox="0 0 880 96" role="img" aria-labelledby="title description">
+  <title id="title">В РАБОТЕ</title>
+  <desc id="description">Keepcrash — инди-игра в активной разработке на Godot и GDScript. Magwing — локальная альтернатива Stable Diffusion для генерации изображений, в разработке.</desc>
+  <style>
+    @keyframes pulse { 0%, 100% { opacity: .45 } 50% { opacity: 1 } }
+    .pulse { animation: pulse 3s ease-in-out infinite }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none } }
+  </style>
+  <rect x="0.5" y=".5" width="431" height="95" rx="4" fill="#0f141c" stroke="#2b3340" stroke-dasharray="4 4"/>
+  <circle class="pulse" cx="21" cy="32" r="3.2" fill="#d9465f"/>
+  <text x="33" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f0f6fc" font-weight="600">Keepcrash</text>
+  <text x="414" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#9fb4cc" text-anchor="end">Godot · GDScript</text>
+  <text x="18" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9ca7b4">Инди-игра в активной разработке.</text>
+  <rect x="448.5" y=".5" width="431" height="95" rx="4" fill="#0f141c" stroke="#2b3340" stroke-dasharray="4 4"/>
+  <circle class="pulse" cx="469" cy="32" r="3.2" fill="#d9465f"/>
+  <text x="481" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f0f6fc" font-weight="600">Magwing</text>
+  <text x="862" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#9fb4cc" text-anchor="end">Локальный ИИ</text>
+  <text x="466" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9ca7b4">Генератор изображений на замену Stable Diffusion · в работе.</text>
+</svg>
