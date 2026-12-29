@@ -51,4 +51,5 @@
   <img src="assets/divider-light.svg" alt="" width="880">
 </picture>
 
-<p align="center"><sub>Open to new roles and collaborations.</sub></p>
+<p align="center"><sub>Open to new roles and collaborations.<br>
+  <a href="https://t.me/khyrouc">Telegram</a> · <a href="mailto:hei5es8vto@gmail.com">hei5es8vto@gmail.com</a></sub></p>

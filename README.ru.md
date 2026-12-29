@@ -51,4 +51,5 @@
   <img src="assets/divider-light.svg" alt="" width="880">
 </picture>
 
-<p align="center"><sub>Открыт к предложениям о работе и совместным проектам.</sub></p>
+<p align="center"><sub>Открыт к предложениям о работе и совместным проектам.<br>
+  <a href="https://t.me/khyrouc">Telegram</a> · <a href="mailto:hei5es8vto@gmail.com">hei5es8vto@gmail.com</a></sub></p>
